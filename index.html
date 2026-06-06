@@ -1,13 +1,113 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>gsap-flip-preloader</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>GSAP Flip Preloader</title>
+		<link rel="stylesheet" href="./src/style.scss" />
+	</head>
+	<body>
+		<div id="app">
+			<div class="preloader" role="status" aria-label="Loading content">
+				<div class="preloader__overlay" aria-hidden="true"></div>
+				<div class="stack__end"></div>
+				<div class="stack__middle"></div>
+				<div class="stack__enter"></div>
+				<div class="stack__start" aria-hidden="true">
+					<div class="image">
+						<img src="/images/img-1.avif" alt="Image 1" />
+					</div>
+					<div class="image">
+						<img src="/images/img-2.avif" alt="Image 2" />
+					</div>
+					<div class="image">
+						<img src="/images/img-3.avif" alt="Image 3" />
+					</div>
+					<div class="image">
+						<img src="/images/img-4.avif" alt="Image 4" />
+					</div>
+					<div class="image">
+						<img src="/images/img-5.avif" alt="Image 5" />
+					</div>
+					<div class="image">
+						<img src="/images/img-6.avif" alt="Image 6" />
+					</div>
+					<div class="image">
+						<img src="/images/img-7.avif" alt="Image 7" />
+					</div>
+					<div class="image">
+						<img src="/images/img-8.avif" alt="Image 8" />
+					</div>
+					<div class="image">
+						<img src="/images/img-9.avif" alt="Image 9" />
+					</div>
+					<div class="image">
+						<img src="/images/img-10.avif" alt="Image 10" />
+					</div>
+					<div class="image">
+						<img src="/images/img-11.avif" alt="Image 11" />
+					</div>
+				</div>
+			</div>
+			<!-- UI overlay grid — single grid for consistent alignment -->
+			<div class="ui">
+				<!-- Decorative frame corners -->
+				<div class="frame" aria-hidden="true">
+					<span class="frame__corner frame__corner--tl"></span>
+					<span class="frame__corner frame__corner--tr"></span>
+					<span class="frame__corner frame__corner--bl"></span>
+					<span class="frame__corner frame__corner--br"></span>
+				</div>
+
+				<div class="grid">
+					<!-- Row 1: Navigation -->
+					<nav class="nav" aria-label="Primary navigation">
+						<div class="nav__left">
+							<div class="logo">By Nishit</div>
+						</div>
+						<div class="nav__right">
+							<div class="badge" aria-hidden="true">
+								<span class="badge__year">© 2026</span>
+								<span class="badge__sep"></span>
+								<span class="badge__tag">Photography</span>
+							</div>
+						</div>
+					</nav>
+
+					<!-- Row 2: Vertical sidebar labels -->
+					<div class="sidebar sidebar--left" aria-hidden="true">
+						<span class="sidebar__label">Travel Series — Vol. I</span>
+					</div>
+					<div class="sidebar sidebar--right" aria-hidden="true">
+						<span class="sidebar__label">47.3769° N, 8.5417° E</span>
+					</div>
+
+					<!-- Row 3: Content footer -->
+					<main class="content">
+						<div class="content__left">
+							<div class="content__meta">
+								<span class="content__line" aria-hidden="true"></span>
+								<span class="content__location">Zürich, CH</span>
+							</div>
+							<h1 class="content__title">Switzerland</h1>
+						</div>
+
+						<div class="content__right">
+							<div class="content__counter">
+								<span class="content__counter-current">06</span>
+								<span class="content__counter-sep">&mdash;</span>
+								<span class="content__counter-total">11</span>
+							</div>
+							<p class="content__text">
+								There are 48 mountain peaks in Switzerland over 4,000 meters high, with the Matterhorn being the most
+								famous.
+							</p>
+						</div>
+					</main>
+				</div>
+			</div>
+		</div>
+		<script type="module" src="/src/main.js"></script>
+	</body>
 </html>
